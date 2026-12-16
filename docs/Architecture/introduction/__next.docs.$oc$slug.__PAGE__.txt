@@ -1,25 +1,25 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/22jpu0ioeg-6i.js"
-5:"/_next/static/chunks/1lemtyxul8nva.js"
-6:"/_next/static/chunks/09gm2vy13m22h.js"
-7:"/_next/static/chunks/0k4qe-_hyavzd.js"
-8:I[936064,["$4","$5","$6","$7"],"default"]
-9:I[481497,["$4","$5","$6","$7"],"default"]
-e:"/_next/static/chunks/3e89i0670otcs.js"
-f:"/_next/static/chunks/2wf6dtda61gme.js"
-10:"/_next/static/chunks/0l7lk3wh304e4.js"
-11:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-12:"/_next/static/chunks/1adne8fdas0e0.js"
-13:"/_next/static/chunks/1i1ytqd5_xisb.js"
-14:I[190776,["$4","$5","$6","$7","$e","$f","$10","$11","$12","$13"],"DocsPage"]
-15:I[390156,["$4","$5","$6","$7","$e","$f","$10","$11","$12","$13"],"Heading"]
-16:I[286720,["$4","$5","$6","$7","$e","$f","$10","$11","$12","$13"],"Mermaid"]
+4:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+5:"/_next/static/chunks/0izfc2_ujzeap.js"
+6:"/_next/static/chunks/0jat7h_yw7k-r.js"
+7:"/_next/static/chunks/09pu9acqscmak.js"
+8:I[339756,["$4","$5","$6","$7"],"default"]
+9:I[837457,["$4","$5","$6","$7"],"default"]
+e:"/_next/static/chunks/36etfujclxolj.js"
+f:"/_next/static/chunks/2slnclqjsz7pz.js"
+10:"/_next/static/chunks/052wo1hi2oj-9.js"
+11:"/_next/static/chunks/2zgrxy9seugy6.js"
+12:"/_next/static/chunks/13axjr_afw7dp.js"
+13:"/_next/static/chunks/18rne1ebqac9t.js"
+14:I[784436,["$4","$5","$6","$7","$e","$f","$10","$11","$12","$13"],"DocsPage"]
+15:I[495492,["$4","$5","$6","$7","$e","$f","$10","$11","$12","$13"],"Heading"]
+16:I[935250,["$4","$5","$6","$7","$e","$f","$10","$11","$12","$13"],"Mermaid"]
 38:"ViewportBoundary"
-39:I[675049,["$4","$5","$6","$7"],"$38"]
+39:I[897367,["$4","$5","$6","$7"],"$38"]
 3a:"MetadataBoundary"
-3b:I[675049,["$4","$5","$6","$7"],"$3a"]
+3b:I[897367,["$4","$5","$6","$7"],"$3a"]
 3c:"$Sreact.suspense"
-3d:I[934035,["$4","$5","$6","$7"],"IconMark"]
+3d:I[27201,["$4","$5","$6","$7"],"IconMark"]
 b:X
 b:C
 c:X
@@ -56,9 +56,9 @@ flowchart LR
     class W1,W2 workerStyled:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","$L14",null,{"toc":[{"depth":2,"url":"#overview","title":"Overview"},{"depth":2,"url":"#master","title":"Master"},{"depth":3,"url":"#leader-active-master","title":"Leader (Active Master)"},{"depth":3,"url":"#standby-master-follower","title":"Standby Master (Follower)"},{"depth":3,"url":"#raft","title":"Raft"},{"depth":2,"url":"#workers","title":"Workers"},{"depth":3,"url":"#registration-and-heartbeat","title":"Registration and heartbeat"},{"depth":3,"url":"#block-storage","title":"Block storage"},{"depth":3,"url":"#replication-optional","title":"Replication (optional)"},{"depth":2,"url":"#client","title":"Client"},{"depth":3,"url":"#read-path","title":"Read path"},{"depth":3,"url":"#write-path","title":"Write path"},{"depth":2,"url":"#summary","title":"Summary"}],"children":[["$","h1",null,{"className":"text-[1.75em] font-semibold","children":"Basic Architecture"}],null,["$","div",null,{"className":"prose flex-1 text-fd-foreground/90","children":[[["$","p",null,{"children":["This document describes the core components and data flow of Curvine as implemented in the codebase: ",["$","strong",null,{"children":"Master"}]," (metadata and Raft), ",["$","strong",null,{"children":"Worker"}]," (block storage), and ",["$","strong",null,{"children":"Client"}]," (read/write paths)."]}],"\n",["$","$L15",null,{"as":"h2","id":"overview","children":"Overview"}],"\n",["$","p",null,{"children":["Curvine is a distributed file cache layer. The ",["$","strong",null,{"children":"Master"}]," manages metadata and block placement; ",["$","strong",null,{"children":"Workers"}]," store block data and serve read/write; ",["$","strong",null,{"children":"Clients"}]," (FUSE, SDK, CLI) talk to Master for metadata and to Workers for data. Metadata is replicated via ",["$","strong",null,{"children":"Raft"}]," for high availability."]}],"\n",["$","$L16",null,{"chart":"$17"}],"\n",["$","hr",null,{}],"\n",["$","$L15",null,{"as":"h2","id":"master","children":"Master"}],"\n",["$","p",null,{"children":["The Master is the control plane: it holds the file system metadata (directory tree, file inodes, block locations), manages Worker registration, and allocates blocks for writes. For high availability, multiple Master nodes form a ",["$","strong",null,{"children":"Raft group"}],"; only the ",["$","strong",null,{"children":"leader"}]," serves metadata write RPC; ",["$","strong",null,{"children":"followers"}]," replay the journal to keep state in sync."]}],"\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33"],null]}]]}],["$L34","$L35"],"$L36"]}],"p":"$@37","v":null,"s":"$c"}}]]
 2:[["children",{"s":{"n":"slug","t":"oc","k":"Architecture/introduction","s":[]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
 1:[["children",{"s":"docs","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L39",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L3b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Basic Architecture - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L3d","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@3e","v":null,"s":"$c"}},"a":"$@3f","u":"$@40","b":"k36GQzYsIaknYW_1iUa8R"}
-41:I[951315,["$4","$5","$6","$7","$e","$f","$10","$11","$12","$13"],"default"]
-42:I[675049,["$4","$5","$6","$7"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L39",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L3b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Basic Architecture - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L3d","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@3e","v":null,"s":"$c"}},"a":"$@3f","u":"$@40","b":"ljH2qcHRHKVGgEp11Jso6"}
+41:I[647873,["$4","$5","$6","$7","$e","$f","$10","$11","$12","$13"],"default"]
+42:I[897367,["$4","$5","$6","$7"],"OutletBoundary"]
 18:["$","$L15",null,{"as":"h3","id":"leader-active-master","children":"Leader (Active Master)"}]
 19:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Role"}],": The Raft leader is the only node that accepts metadata-mutating RPC (create file, add block, rename, delete, mount/umount, etc.)."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Journal"}],": Every metadata change is persisted as a ",["$","strong",null,{"children":"journal entry"}]," (e.g. ",["$","code",null,{"children":"Mkdir"}],", ",["$","code",null,{"children":"CreateFile"}],", ",["$","code",null,{"children":"AddBlock"}],", ",["$","code",null,{"children":"CompleteFile"}],", ",["$","code",null,{"children":"Rename"}],", ",["$","code",null,{"children":"Delete"}],", ",["$","code",null,{"children":"Mount"}],", ",["$","code",null,{"children":"UnMount"}],"). The leader appends entries to the Raft log; once committed, they are applied to the in-memory metadata tree (",["$","code",null,{"children":"FsDir"}],")."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Components"}],": ",["$","code",null,{"children":"MasterHandler"}]," serves RPC; ",["$","code",null,{"children":"MasterFilesystem"}]," and ",["$","code",null,{"children":"FsDir"}]," hold the directory/file and block mapping; ",["$","code",null,{"children":"JournalWriter"}]," writes entries; ",["$","code",null,{"children":"WorkerManager"}]," tracks Workers and block placement; ",["$","code",null,{"children":"MountManager"}]," manages UFS mount points."]}],"\n"]}]
 1a:["$","$L15",null,{"as":"h3","id":"standby-master-follower","children":"Standby Master (Follower)"}]
@@ -87,8 +87,8 @@ flowchart LR
 31:["$","$L15",null,{"as":"h2","id":"summary","children":"Summary"}]
 32:["$","div",null,{"className":"relative overflow-auto prose-no-margin my-6","tabIndex":0,"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"Component"}],["$","th",null,{"children":"Responsibility"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Master (leader)"}]}],["$","td",null,{"children":"Metadata (FsDir), journal write, block allocation, Worker map, mount table; serves all metadata RPC."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Master (follower)"}]}],["$","td",null,{"children":"Replay Raft journal (JournalLoader) to keep FsDir in sync; no metadata write RPC."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Raft"}]}],["$","td",null,{"children":"Replicate journal entries; leader election and failover; RocksDB log storage."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Worker"}]}],["$","td",null,{"children":"Block storage (BlockStore/BlockDataset), block read/write RPC, heartbeat to Master."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","strong",null,{"children":"Client"}]}],["$","td",null,{"children":"Get metadata and block locations from Master; read/write block data from/to Workers; for UFS mounts, apply write type and cache/consistency behavior."}]]}]]}]]}]}]
 33:["$","p",null,{"children":["For deployment topology and startup order, see ",["$","$L41",null,{"href":"/docs/Deploy/Deployment-Overview/Deployment-Architecture","children":"Deployment Architecture"}],". For UFS and cache semantics, see ",["$","$L41",null,{"href":"/docs/User-Manuals/Key-Features/ufs","children":"Data Orchestration"}]," and ",["$","$L41",null,{"href":"/docs/User-Manuals/Key-Features/cache","children":"Cache"}],"."]}]
-34:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-35:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+34:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+35:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 36:["$","$L42",null,{"children":["$","$3c",null,{"name":"Next.MetadataOutlet","children":"$@43"}]}]
 40:true
 c:300

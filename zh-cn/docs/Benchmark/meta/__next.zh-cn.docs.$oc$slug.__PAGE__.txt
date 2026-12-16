@@ -1,26 +1,26 @@
 4:"$Sreact.fragment"
-5:"/_next/static/chunks/22jpu0ioeg-6i.js"
-6:"/_next/static/chunks/1lemtyxul8nva.js"
-7:"/_next/static/chunks/09gm2vy13m22h.js"
-8:"/_next/static/chunks/0k4qe-_hyavzd.js"
-9:I[936064,["$5","$6","$7","$8"],"default"]
-a:I[481497,["$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3e89i0670otcs.js"
-10:"/_next/static/chunks/2wf6dtda61gme.js"
-11:"/_next/static/chunks/0l7lk3wh304e4.js"
-12:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-13:"/_next/static/chunks/1adne8fdas0e0.js"
-14:"/_next/static/chunks/1i1ytqd5_xisb.js"
-15:I[190776,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
-16:I[390156,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
-17:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
-18:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
+5:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+6:"/_next/static/chunks/0izfc2_ujzeap.js"
+7:"/_next/static/chunks/0jat7h_yw7k-r.js"
+8:"/_next/static/chunks/09pu9acqscmak.js"
+9:I[339756,["$5","$6","$7","$8"],"default"]
+a:I[837457,["$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/36etfujclxolj.js"
+10:"/_next/static/chunks/2slnclqjsz7pz.js"
+11:"/_next/static/chunks/052wo1hi2oj-9.js"
+12:"/_next/static/chunks/2zgrxy9seugy6.js"
+13:"/_next/static/chunks/13axjr_afw7dp.js"
+14:"/_next/static/chunks/18rne1ebqac9t.js"
+15:I[784436,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
+16:I[495492,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
+17:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
+18:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
 39:"ViewportBoundary"
-3a:I[675049,["$5","$6","$7","$8"],"$39"]
+3a:I[897367,["$5","$6","$7","$8"],"$39"]
 3b:"MetadataBoundary"
-3c:I[675049,["$5","$6","$7","$8"],"$3b"]
+3c:I[897367,["$5","$6","$7","$8"],"$3b"]
 3d:"$Sreact.suspense"
-3e:I[934035,["$5","$6","$7","$8"],"IconMark"]
+3e:I[27201,["$5","$6","$7","$8"],"IconMark"]
 c:X
 c:C
 d:X
@@ -28,8 +28,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 3:[["children",{"s":{"n":"slug","t":"oc","k":"Benchmark/meta","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 2:[["children",{"s":"docs","h":32,"c":"$Q3"}]]
 1:[["children",{"s":"zh-cn","h":96,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L3a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L3c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"元数据性能测试 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L3e","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@3f","v":null,"s":"$d"}},"a":"$@40","u":"$@41","b":"k36GQzYsIaknYW_1iUa8R"}
-42:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L3a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L3c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"元数据性能测试 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L3e","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@3f","v":null,"s":"$d"}},"a":"$@40","u":"$@41","b":"ljH2qcHRHKVGgEp11Jso6"}
+42:I[897367,["$5","$6","$7","$8"],"OutletBoundary"]
 19:["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"export"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":" CLASSPATH"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":"="}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"$$("}],["$","span",null,{"style":{"--shiki-light":"#005CC5","--shiki-dark":"#79B8FF"},"children":"echo"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":" $CURVINE_HOME"}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":"/lib/curvine-hadoop-"}],["$","span",null,{"style":{"--shiki-light":"#005CC5","--shiki-dark":"#79B8FF"},"children":"*"}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":"shade.jar"}],["$","span",null,{"style":{"--shiki-light":"#D73A49","--shiki-dark":"#F97583"},"children":" |"}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":" tr"}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":" ' '"}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":" ':'"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":")"}]]}]
 1a:["$","span",null,{"className":"line"}]
 1b:["$","span",null,{"className":"line","children":["$","span",null,{"style":{"--shiki-light":"#6A737D","--shiki-dark":"#6A737D"},"children":"# 测试操作类型（需传入参数，可选值如下）"}]}]
@@ -58,8 +58,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 32:["$","p",null,{"children":["本次测试基于上述环境及参数，分别执行 ",["$","code",null,{"children":"createWrite"}],"（创建写入）、",["$","code",null,{"children":"openRead"}],"（打开读取）、",["$","code",null,{"children":"rename"}],"（重命名）、",["$","code",null,{"children":"delete"}],"（删除）4 种元数据操作，每个操作重复执行 3 次，取平均值作为最终结果，确保测试数据的准确性。"]}]
 33:["$","$L16",null,{"as":"h3","id":"31-测试结果汇总表","children":"3.1 测试结果汇总表"}]
 34:["$","div",null,{"className":"relative overflow-auto prose-no-margin my-6","tabIndex":0,"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"测试操作类型"}],["$","th",null,{"style":{"textAlign":"right"},"children":"平均每秒操作数（QPS）"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"children":"createWrite"}],"（创建写入）"]}],["$","td",null,{"style":{"textAlign":"right"},"children":"21192"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"children":"openRead"}],"（打开读取）"]}],["$","td",null,{"style":{"textAlign":"right"},"children":"60181"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"children":"rename"}],"（重命名）"]}],["$","td",null,{"style":{"textAlign":"right"},"children":"27776"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"children":"delete"}],"（删除）"]}],["$","td",null,{"style":{"textAlign":"right"},"children":"30511"}]]}]]}]]}]}]
-35:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-36:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+35:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+36:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 37:["$","$L42",null,{"children":["$","$3d",null,{"name":"Next.MetadataOutlet","children":"$@43"}]}]
 41:true
 d:300

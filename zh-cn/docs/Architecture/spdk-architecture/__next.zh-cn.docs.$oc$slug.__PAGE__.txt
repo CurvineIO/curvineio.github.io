@@ -1,26 +1,26 @@
 4:"$Sreact.fragment"
-5:"/_next/static/chunks/22jpu0ioeg-6i.js"
-6:"/_next/static/chunks/1lemtyxul8nva.js"
-7:"/_next/static/chunks/09gm2vy13m22h.js"
-8:"/_next/static/chunks/0k4qe-_hyavzd.js"
-9:I[936064,["$5","$6","$7","$8"],"default"]
-a:I[481497,["$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3e89i0670otcs.js"
-10:"/_next/static/chunks/2wf6dtda61gme.js"
-11:"/_next/static/chunks/0l7lk3wh304e4.js"
-12:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-13:"/_next/static/chunks/1adne8fdas0e0.js"
-14:"/_next/static/chunks/1i1ytqd5_xisb.js"
-15:I[190776,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
-16:I[390156,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
-17:I[951315,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
-18:I[286720,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Mermaid"]
+5:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+6:"/_next/static/chunks/0izfc2_ujzeap.js"
+7:"/_next/static/chunks/0jat7h_yw7k-r.js"
+8:"/_next/static/chunks/09pu9acqscmak.js"
+9:I[339756,["$5","$6","$7","$8"],"default"]
+a:I[837457,["$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/36etfujclxolj.js"
+10:"/_next/static/chunks/2slnclqjsz7pz.js"
+11:"/_next/static/chunks/052wo1hi2oj-9.js"
+12:"/_next/static/chunks/2zgrxy9seugy6.js"
+13:"/_next/static/chunks/13axjr_afw7dp.js"
+14:"/_next/static/chunks/18rne1ebqac9t.js"
+15:I[784436,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
+16:I[495492,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
+17:I[647873,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
+18:I[935250,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Mermaid"]
 6b:"ViewportBoundary"
-6c:I[675049,["$5","$6","$7","$8"],"$6b"]
+6c:I[897367,["$5","$6","$7","$8"],"$6b"]
 6d:"MetadataBoundary"
-6e:I[675049,["$5","$6","$7","$8"],"$6d"]
+6e:I[897367,["$5","$6","$7","$8"],"$6d"]
 6f:"$Sreact.suspense"
-70:I[934035,["$5","$6","$7","$8"],"IconMark"]
+70:I[27201,["$5","$6","$7","$8"],"IconMark"]
 c:X
 c:C
 d:X
@@ -28,10 +28,10 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 3:[["children",{"s":{"n":"slug","t":"oc","k":"Architecture/spdk-architecture","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 2:[["children",{"s":"docs","h":32,"c":"$Q3"}]]
 1:[["children",{"s":"zh-cn","h":96,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L6c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L6e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$6f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SPDK 集成架构 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L70","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@71","v":null,"s":"$d"}},"a":"$@72","u":"$@73","b":"k36GQzYsIaknYW_1iUa8R"}
-74:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
-75:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
-76:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L6c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L6e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$6f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SPDK 集成架构 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L70","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@71","v":null,"s":"$d"}},"a":"$@72","u":"$@73","b":"ljH2qcHRHKVGgEp11Jso6"}
+74:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
+75:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
+76:I[897367,["$5","$6","$7","$8"],"OutletBoundary"]
 19:["$","li",null,{"children":["创建 ",["$","code",null,{"children":"SpdkPoller"}]," 线程"]}]
 1a:["$","li",null,{"children":"为每个 controller 维护 qpair 池"}]
 1b:["$","p",null,{"children":["每个 Worker 进程只会存在一个 ",["$","code",null,{"children":"SpdkEnv"}],"，并从 ",["$","code",null,{"children":"SpdkConf"}]," 初始化。"]}]
@@ -110,8 +110,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 64:["$","div",null,{"className":"relative overflow-auto prose-no-margin my-6","tabIndex":0,"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"文件"}],["$","th",null,{"children":"作用"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"orpc/src/io/spdk_env.rs"}]}],["$","td",null,{"children":"全局 SPDK 环境初始化、SpdkEnvState 生命周期"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"orpc/src/io/spdk_poller.rs"}]}],["$","td",null,{"children":"Poller 线程、I/O 提交、完成回调、IoOp/IoRequest/IoCompletion"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"orpc/src/io/spdk_bdev.rs"}]}],["$","td",null,{"children":"SpdkBdev 读写、SpdkIoChannel、DmaBuf、分块 I/O"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"orpc/src/io/spdk_ffi.rs"}]}],["$","td",null,{"children":"SPDK C 库的原始 FFI 绑定"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"orpc/csrc/spdk_opts_helper.c"}]}],["$","td",null,{"children":"SPDK opts 初始化的 C 辅助函数"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"orpc/src/io/block_io.rs"}]}],["$","td",null,{"children":"BlockIO trait 和 BlockDevice enum"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"curvine-server/src/worker/storage/dir_state.rs"}]}],["$","td",null,{"children":"BdevOffsetAllocator"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"curvine-server/src/worker/storage/spdk_meta_store.rs"}]}],["$","td",null,{"children":"基于 RocksDB 的 block metadata"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"curvine-server/src/worker/storage/vfs_dataset.rs"}]}],["$","td",null,{"children":"支持 SPDK create/finalize/abort 的 VfsDataset"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"curvine-docker/deploy/spdk/curvine-cluster-spdk.toml"}]}],["$","td",null,{"children":"SPDK worker 配置"}]]}]]}]]}]}]
 65:["$","a",null,{"id":"ref-spdk-iops"}]
 66:["$","p",null,{"children":["[[1]] ",["$","$L17",null,{"href":"https://spdk.io/news/2019/05/06/nvme/","children":"10.39M Storage I/O Per Second From One Thread"}]]}]
-67:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-68:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+67:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+68:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 69:["$","$L76",null,{"children":["$","$6f",null,{"name":"Next.MetadataOutlet","children":"$@77"}]}]
 73:true
 d:300

@@ -1,25 +1,25 @@
 3:"$Sreact.fragment"
-4:"/_next/static/chunks/22jpu0ioeg-6i.js"
-5:"/_next/static/chunks/1lemtyxul8nva.js"
-6:"/_next/static/chunks/09gm2vy13m22h.js"
-7:"/_next/static/chunks/0k4qe-_hyavzd.js"
-8:I[936064,["$4","$5","$6","$7"],"default"]
-9:I[481497,["$4","$5","$6","$7"],"default"]
-12:"/_next/static/chunks/0rja8znhskf6-.js"
-13:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-14:"/_next/static/chunks/3z_7934nlxsf-.js"
-15:"/_next/static/chunks/0j776_k4f6res.js"
-16:I[769197,["$4","$5","$6","$7","$12","$13","$14","$15"],""]
-17:I[951315,["$4","$5","$6","$7","$12","$13","$14","$15"],"default"]
+4:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+5:"/_next/static/chunks/0izfc2_ujzeap.js"
+6:"/_next/static/chunks/0jat7h_yw7k-r.js"
+7:"/_next/static/chunks/09pu9acqscmak.js"
+8:I[339756,["$4","$5","$6","$7"],"default"]
+9:I[837457,["$4","$5","$6","$7"],"default"]
+12:"/_next/static/chunks/03_rm_3aalq4m.js"
+13:"/_next/static/chunks/2zgrxy9seugy6.js"
+14:"/_next/static/chunks/0iz8d4q95b61z.js"
+15:"/_next/static/chunks/1q17iz11gr_wm.js"
+16:I[522016,["$4","$5","$6","$7","$12","$13","$14","$15"],""]
+17:I[647873,["$4","$5","$6","$7","$12","$13","$14","$15"],"default"]
 18:"CollapsibleAside"
-19:I[623882,["$4","$5","$6","$7","$12","$13","$14","$15"],"$18"]
-1a:I[164341,["$4","$5","$6","$7","$12","$13","$14","$15"],"default"]
+19:I[920518,["$4","$5","$6","$7","$12","$13","$14","$15"],"$18"]
+1a:I[505014,["$4","$5","$6","$7","$12","$13","$14","$15"],"default"]
 2b:"ViewportBoundary"
-2c:I[675049,["$4","$5","$6","$7"],"$2b"]
+2c:I[897367,["$4","$5","$6","$7"],"$2b"]
 2d:"MetadataBoundary"
-2e:I[675049,["$4","$5","$6","$7"],"$2d"]
+2e:I[897367,["$4","$5","$6","$7"],"$2d"]
 2f:"$Sreact.suspense"
-30:I[934035,["$4","$5","$6","$7"],"IconMark"]
+30:I[27201,["$4","$5","$6","$7"],"IconMark"]
 b:X
 b:C
 c:X
@@ -28,8 +28,8 @@ f:[["children",{"s":{"n":"tag","t":"d","k":"storage","s":[]},"h":96,"d":{"r":["$
 d:[["children",{"s":"tags","h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@e","v":"$b","s":"$c"},"c":"$Qf"}]]
 2:[["children",{"s":"blog","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
 1:[["children",{"s":"(home)","h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Curvine"}],["$","meta","1",{"name":"description","content":"AI-native, cloud-native file system in Rust. Full POSIX on object storage with a multi-tier distributed cache, for AI training, inference, and agents. CNCF Sandbox project."}],["$","link","2",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","3",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","4",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","5",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L30","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@31","v":null,"s":"$c"}},"a":"$@32","u":"$@33","b":"k36GQzYsIaknYW_1iUa8R"}
-34:I[675049,["$4","$5","$6","$7"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Curvine"}],["$","meta","1",{"name":"description","content":"AI-native, cloud-native file system in Rust. Full POSIX on object storage with a multi-tier distributed cache, for AI training, inference, and agents. CNCF Sandbox project."}],["$","link","2",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","3",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","4",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","5",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L30","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@31","v":null,"s":"$c"}},"a":"$@32","u":"$@33","b":"ljH2qcHRHKVGgEp11Jso6"}
+34:I[897367,["$4","$5","$6","$7"],"OutletBoundary"]
 1b:["$","li","/blog/2026/10/23/starrocks-curvine-production-acceleration",{"children":["$","$L17",null,{"href":"/blog/2026/10/23/starrocks-curvine-production-acceleration","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-muted-foreground","children":"StarRocks on Curvine: Cutting 10 Production Slow Queries from 53.7s to 16.8s"}]}]
 1c:["$","li","/blog/2026/10/18/starrocks-ssb-curvine",{"children":["$","$L17",null,{"href":"/blog/2026/10/18/starrocks-ssb-curvine","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-foreground","children":"1-Billion-Row SSB: StarRocks Compute-Storage Separation on Curvine Cuts Query Time in Half"}]}]
 1d:["$","li","/blog/curvine-architecture-overview",{"children":["$","$L17",null,{"href":"/blog/curvine-architecture-overview","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-muted-foreground","children":"Curvine Architecture Deep Dive: System Design, Containers, and Data Flow"}]}]
@@ -43,7 +43,7 @@ d:[["children",{"s":"tags","h":96,"d":{"r":["$","$3","c",{"children":[null,["$",
 25:["$","li","/blog/2026/03/19/curvine-cache-fs-mode",{"children":["$","$L17",null,{"href":"/blog/2026/03/19/curvine-cache-fs-mode","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-muted-foreground","children":"Curvine: Next-Generation Unified Data Access Layer, Combining POSIX and High-Speed Cache"}]}]
 26:["$","li","/blog/2026/03/15/distributed-cache-pain",{"children":["$","$L17",null,{"href":"/blog/2026/03/15/distributed-cache-pain","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-foreground","children":"The Pain of Distributed Cache: Ideal vs. Reality"}]}]
 27:["$","details","2025",{"open":true,"className":"group/year text-sm","children":[["$","summary",null,{"className":"flex cursor-pointer list-none items-center gap-1.5 rounded-md py-1 font-medium text-fd-muted-foreground transition-colors hover:text-fd-primary [&::-webkit-details-marker]:hidden","children":[["$","$L1a",null,{"icon":"$11:0:1:d:r:props:children:0:props:children:1:props:children:props:children:1:props:children:0:props:children:0:props:children:0:props:icon","className":"size-3.5 shrink-0 transition-transform group-open/year:rotate-90"}],"2025",["$","span",null,{"className":"ms-auto text-xs font-normal opacity-70","children":7}]]}],["$","ul",null,{"className":"mt-1.5 space-y-1.5 border-s ps-3","children":[["$","li","/blog/2025/11/27/observability",{"children":["$","$L17",null,{"href":"/blog/2025/11/27/observability","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-foreground","children":"Observability Construction for Curvine"}]}],["$","li","/blog/2025/09/28/user-guide",{"children":["$","$L17",null,{"href":"/blog/2025/09/28/user-guide","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-muted-foreground","children":"Curvine Distributed Cache System User Guide"}]}],["$","li","/blog/2025/08/08/fio-bench",{"children":["$","$L17",null,{"href":"/blog/2025/08/08/fio-bench","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-foreground","children":"Building a Curvine Cluster from Scratch & FIO Testing"}]}],["$","li","/blog/2025/07/25/datafun-conference",{"children":["$","$L17",null,{"href":"/blog/2025/07/25/datafun-conference","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-muted-foreground","children":"Curvine: High-Performance Distributed Cache——DataFun Intelligent Conference"}]}],["$","li","/blog/2025/07/15/what-is-curvine",{"children":["$","$L17",null,{"href":"/blog/2025/07/15/what-is-curvine","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-foreground","children":"Curvine: High-Performance Distributed Cache(Now Open Source)"}]}],["$","li","/blog/welcome",{"children":["$","$L17",null,{"href":"/blog/welcome","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-muted-foreground","children":"Curvine Caching now comming!"}]}],["$","li","/blog/2025/02/11/starrocks-compute-storage-separation-curvine",{"children":["$","$L17",null,{"href":"/blog/2025/02/11/starrocks-compute-storage-separation-curvine","data-active":false,"className":"block truncate rounded-md px-2 py-1.5 transition-colors hover:overflow-visible hover:whitespace-normal hover:text-fd-primary data-[active=true]:font-semibold data-[active=true]:text-fd-primary text-fd-foreground","children":"StarRocks Compute-Storage Separation: A Real-World Benchmark ? How Curvine Cache Closes the Performance Gap"}]}]]}]]}]
-28:["$","script","script-0",{"src":"/_next/static/chunks/0j776_k4f6res.js","async":true}]
+28:["$","script","script-0",{"src":"/_next/static/chunks/1q17iz11gr_wm.js","async":true}]
 29:["$","$L34",null,{"children":["$","$2f",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
 33:true
 c:300

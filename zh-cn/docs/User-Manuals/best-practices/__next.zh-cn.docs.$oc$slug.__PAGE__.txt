@@ -1,23 +1,23 @@
 4:"$Sreact.fragment"
-5:"/_next/static/chunks/22jpu0ioeg-6i.js"
-6:"/_next/static/chunks/1lemtyxul8nva.js"
-7:"/_next/static/chunks/09gm2vy13m22h.js"
-8:"/_next/static/chunks/0k4qe-_hyavzd.js"
-9:I[936064,["$5","$6","$7","$8"],"default"]
-a:I[481497,["$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3e89i0670otcs.js"
-10:"/_next/static/chunks/2wf6dtda61gme.js"
-11:"/_next/static/chunks/0l7lk3wh304e4.js"
-12:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-13:"/_next/static/chunks/1adne8fdas0e0.js"
-14:"/_next/static/chunks/1i1ytqd5_xisb.js"
-15:I[190776,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
+5:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+6:"/_next/static/chunks/0izfc2_ujzeap.js"
+7:"/_next/static/chunks/0jat7h_yw7k-r.js"
+8:"/_next/static/chunks/09pu9acqscmak.js"
+9:I[339756,["$5","$6","$7","$8"],"default"]
+a:I[837457,["$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/36etfujclxolj.js"
+10:"/_next/static/chunks/2slnclqjsz7pz.js"
+11:"/_next/static/chunks/052wo1hi2oj-9.js"
+12:"/_next/static/chunks/2zgrxy9seugy6.js"
+13:"/_next/static/chunks/13axjr_afw7dp.js"
+14:"/_next/static/chunks/18rne1ebqac9t.js"
+15:I[784436,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
 8e:"ViewportBoundary"
-8f:I[675049,["$5","$6","$7","$8"],"$8e"]
+8f:I[897367,["$5","$6","$7","$8"],"$8e"]
 90:"MetadataBoundary"
-91:I[675049,["$5","$6","$7","$8"],"$90"]
+91:I[897367,["$5","$6","$7","$8"],"$90"]
 92:"$Sreact.suspense"
-93:I[934035,["$5","$6","$7","$8"],"IconMark"]
+93:I[27201,["$5","$6","$7","$8"],"IconMark"]
 c:X
 c:C
 d:X
@@ -25,11 +25,11 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 3:[["children",{"s":{"n":"slug","t":"oc","k":"User-Manuals/best-practices","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 2:[["children",{"s":"docs","h":32,"c":"$Q3"}]]
 1:[["children",{"s":"zh-cn","h":96,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L8f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L91",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$92",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Best Practices - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L93","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@94","v":null,"s":"$d"}},"a":"$@95","u":"$@96","b":"k36GQzYsIaknYW_1iUa8R"}
-97:I[390156,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
-98:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
-99:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
-a1:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L8f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L91",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$92",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Best Practices - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L93","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@94","v":null,"s":"$d"}},"a":"$@95","u":"$@96","b":"ljH2qcHRHKVGgEp11Jso6"}
+97:I[495492,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
+98:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
+99:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
+a1:I[897367,["$5","$6","$7","$8"],"OutletBoundary"]
 16:["$","$L97",null,{"as":"h2","id":"1-deployment-best-practices","children":"1. Deployment Best Practices"}]
 17:["$","$L97",null,{"as":"h3","id":"11-cluster-sizing-guidelines","children":"1.1 Cluster Sizing Guidelines"}]
 18:["$","div",null,{"className":"relative overflow-auto prose-no-margin my-6","tabIndex":0,"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"Role"}],["$","th",null,{"children":"Minimum (Dev/Test)"}],["$","th",null,{"children":"Recommended (Production)"}],["$","th",null,{"children":"Notes"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":"Master"}],["$","td",null,{"children":"1 node"}],["$","td",null,{"children":"3 nodes (Raft group)"}],["$","td",null,{"children":"Odd number for quorum; 3-node tolerates 1 failure"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"Worker"}],["$","td",null,{"children":"1 node"}],["$","td",null,{"children":"3+ nodes"}],["$","td",null,{"children":"Scale horizontally based on cache capacity needs"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"FUSE"}],["$","td",null,{"children":"Co-located with app"}],["$","td",null,{"children":"1 per compute node"}],["$","td",null,{"children":"Deploy close to the workload for locality"}]]}]]}]]}]}]
@@ -146,8 +146,8 @@ a1:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
 87:["$","hr",null,{}]
 88:["$","$L97",null,{"as":"h2","id":"12-upgrade-and-maintenance","children":"12. Upgrade and Maintenance"}]
 89:["$","ul",null,{"children":["\n",["$","li",null,{"children":"Always take a metadata snapshot before upgrading Master nodes."}],"\n",["$","li",null,{"children":"Perform rolling upgrades: upgrade Followers first, then trigger leader transfer and upgrade the last node."}],"\n",["$","li",null,{"children":["After upgrading Workers, verify heartbeat registration via the Web UI or ",["$","code",null,{"children":"bin/cv report"}],"."]}],"\n",["$","li",null,{"children":["Test FUSE remount after upgrades: ",["$","code",null,{"children":"bin/curvine-fuse.sh restart"}],"."]}],"\n",["$","li",null,{"children":["Keep ",["$","code",null,{"children":"retain_checkpoint_num = 3"}]," (default) to allow rollback to previous metadata states."]}],"\n"]}]
-8a:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-8b:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+8a:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+8b:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 8c:["$","$La1",null,{"children":["$","$92",null,{"name":"Next.MetadataOutlet","children":"$@a2"}]}]
 96:true
 d:300

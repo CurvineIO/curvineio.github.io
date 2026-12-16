@@ -1,25 +1,25 @@
 4:"$Sreact.fragment"
-5:"/_next/static/chunks/22jpu0ioeg-6i.js"
-6:"/_next/static/chunks/1lemtyxul8nva.js"
-7:"/_next/static/chunks/09gm2vy13m22h.js"
-8:"/_next/static/chunks/0k4qe-_hyavzd.js"
-9:I[936064,["$5","$6","$7","$8"],"default"]
-a:I[481497,["$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3e89i0670otcs.js"
-10:"/_next/static/chunks/2wf6dtda61gme.js"
-11:"/_next/static/chunks/0l7lk3wh304e4.js"
-12:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-13:"/_next/static/chunks/1adne8fdas0e0.js"
-14:"/_next/static/chunks/1i1ytqd5_xisb.js"
-15:I[190776,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
-16:I[390156,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
-17:I[640788,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Image"]
+5:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+6:"/_next/static/chunks/0izfc2_ujzeap.js"
+7:"/_next/static/chunks/0jat7h_yw7k-r.js"
+8:"/_next/static/chunks/09pu9acqscmak.js"
+9:I[339756,["$5","$6","$7","$8"],"default"]
+a:I[837457,["$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/36etfujclxolj.js"
+10:"/_next/static/chunks/2slnclqjsz7pz.js"
+11:"/_next/static/chunks/052wo1hi2oj-9.js"
+12:"/_next/static/chunks/2zgrxy9seugy6.js"
+13:"/_next/static/chunks/13axjr_afw7dp.js"
+14:"/_next/static/chunks/18rne1ebqac9t.js"
+15:I[784436,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
+16:I[495492,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
+17:I[224110,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Image"]
 2c:"ViewportBoundary"
-2d:I[675049,["$5","$6","$7","$8"],"$2c"]
+2d:I[897367,["$5","$6","$7","$8"],"$2c"]
 2e:"MetadataBoundary"
-2f:I[675049,["$5","$6","$7","$8"],"$2e"]
+2f:I[897367,["$5","$6","$7","$8"],"$2e"]
 30:"$Sreact.suspense"
-31:I[934035,["$5","$6","$7","$8"],"IconMark"]
+31:I[27201,["$5","$6","$7","$8"],"IconMark"]
 c:X
 c:C
 d:X
@@ -27,9 +27,9 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 3:[["children",{"s":{"n":"slug","t":"oc","k":"Overview/introduction","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 2:[["children",{"s":"docs","h":32,"c":"$Q3"}]]
 1:[["children",{"s":"zh-cn","h":96,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Curvine简介 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L31","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@32","v":null,"s":"$d"}},"a":"$@33","u":"$@34","b":"k36GQzYsIaknYW_1iUa8R"}
-35:I[951315,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
-36:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Curvine简介 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L31","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@32","v":null,"s":"$d"}},"a":"$@33","u":"$@34","b":"ljH2qcHRHKVGgEp11Jso6"}
+35:I[647873,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
+36:I[897367,["$5","$6","$7","$8"],"OutletBoundary"]
 18:["$","tr",null,{"children":[["$","td",null,{"children":"delete"}],["$","td",null,{"style":{"textAlign":"right"},"children":"39,013"}],["$","td",null,{"style":{"textAlign":"right"},"children":"41,000"}],["$","td",null,{"style":{"textAlign":"right"},"children":"1,900"}]]}]
 19:["$","p",null,{"children":[" ",["$","strong",null,{"children":"注"}],"： 对比数据选取的并发度均为40"]}]
 1a:["$","p",null,{"children":[" ",["$","strong",null,{"children":"详细结果"}],"： ",["$","$L35",null,{"href":"https://curvineio.github.io/docs/Benchmark/meta/","children":"https://curvineio.github.io/docs/Benchmark/meta/"}]]}]
@@ -46,8 +46,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 25:["$","$L16",null,{"as":"h2","id":"-模块化架构","children":"🧩 模块化架构"}]
 26:["$","p",null,{"children":["Curvine 采用模块化代码组织。当前 ",["$","code",null,{"children":"main"}]," 分支的主要组件包括："]}]
 27:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"crates/core"}],"：运行时、RPC、网络、I/O、内存分配、指标与故障注入基础能力"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"crates/common"}],"：共享配置、协议、元数据、文件系统、存储与 UFS API"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"crates/metadata"}],"：基于 Raft 的元数据复制"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"curvine-server"}],"：Master、Worker 与 MDS 服务端实现（",["$","code",null,{"children":"--service master"}],"、",["$","code",null,{"children":"worker"}]," 或 ",["$","code",null,{"children":"mds"}],"）"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"crates/server"}],"：独立处理 Load / Export 作业的 Transfer 服务"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"crates/client"}],"：Rust 客户端核心、统一文件系统、传输作业客户端与压测运行器"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"curvine-fuse"}],"：提供 POSIX 访问的 FUSE 守护进程"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"curvine-libsdk"}],"：基于原生客户端封装的 Java / Python SDK 绑定"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"curvine-ufs"}]," 与 ",["$","strong",null,{"children":"crates/adapters"}],"：UFS 后端与存储适配器（OpenDAL、OSS-HDFS、HDFS JNI、RocksDB、本地与 SPDK 存储）"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"curvine-cli"}],"：原生命令行工具 ",["$","code",null,{"children":"cv"}]]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"curvine-web"}],"：Web UI 静态资源与服务端 Web 支持"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"curvine-csi"}],"：面向 Kubernetes 的 CSI 驱动"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"curvine-tests"}],"：集成测试、回归工具与基准测试工具"]}],"\n"]}]
-28:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-29:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+28:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+29:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 2a:["$","$L36",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
 34:true
 d:300

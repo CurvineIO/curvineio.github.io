@@ -1,26 +1,26 @@
 4:"$Sreact.fragment"
-5:"/_next/static/chunks/22jpu0ioeg-6i.js"
-6:"/_next/static/chunks/1lemtyxul8nva.js"
-7:"/_next/static/chunks/09gm2vy13m22h.js"
-8:"/_next/static/chunks/0k4qe-_hyavzd.js"
-9:I[936064,["$5","$6","$7","$8"],"default"]
-a:I[481497,["$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3e89i0670otcs.js"
-10:"/_next/static/chunks/2wf6dtda61gme.js"
-11:"/_next/static/chunks/0l7lk3wh304e4.js"
-12:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-13:"/_next/static/chunks/1adne8fdas0e0.js"
-14:"/_next/static/chunks/1i1ytqd5_xisb.js"
-15:I[190776,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
-16:I[286720,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Mermaid"]
-17:I[390156,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
-18:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
+5:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+6:"/_next/static/chunks/0izfc2_ujzeap.js"
+7:"/_next/static/chunks/0jat7h_yw7k-r.js"
+8:"/_next/static/chunks/09pu9acqscmak.js"
+9:I[339756,["$5","$6","$7","$8"],"default"]
+a:I[837457,["$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/36etfujclxolj.js"
+10:"/_next/static/chunks/2slnclqjsz7pz.js"
+11:"/_next/static/chunks/052wo1hi2oj-9.js"
+12:"/_next/static/chunks/2zgrxy9seugy6.js"
+13:"/_next/static/chunks/13axjr_afw7dp.js"
+14:"/_next/static/chunks/18rne1ebqac9t.js"
+15:I[784436,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
+16:I[935250,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Mermaid"]
+17:I[495492,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
+18:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
 27:"ViewportBoundary"
-28:I[675049,["$5","$6","$7","$8"],"$27"]
+28:I[897367,["$5","$6","$7","$8"],"$27"]
 29:"MetadataBoundary"
-2a:I[675049,["$5","$6","$7","$8"],"$29"]
+2a:I[897367,["$5","$6","$7","$8"],"$29"]
 2b:"$Sreact.suspense"
-2c:I[934035,["$5","$6","$7","$8"],"IconMark"]
+2c:I[27201,["$5","$6","$7","$8"],"IconMark"]
 c:X
 c:C
 d:X
@@ -28,10 +28,10 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 3:[["children",{"s":{"n":"slug","t":"oc","k":"Deploy/Transfer-Service/Overview","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 2:[["children",{"s":"docs","h":32,"c":"$Q3"}]]
 1:[["children",{"s":"zh-cn","h":96,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L28",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Transfer 服务 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L2c","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@2d","v":null,"s":"$d"}},"a":"$@2e","u":"$@2f","b":"k36GQzYsIaknYW_1iUa8R"}
-30:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
-31:I[951315,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
-32:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L28",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Transfer 服务 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L2c","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@2d","v":null,"s":"$d"}},"a":"$@2e","u":"$@2f","b":"ljH2qcHRHKVGgEp11Jso6"}
+30:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
+31:I[647873,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
+32:I[897367,["$5","$6","$7","$8"],"OutletBoundary"]
 19:["$","$L30",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"["}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"transfer"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"]"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"enabled = "}],["$","span",null,{"style":{"--shiki-light":"#005CC5","--shiki-dark":"#79B8FF"},"children":"true"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"store_url = "}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":"\"sqlite:///var/lib/curvine-transfer/transfer.db\""}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"hostname = "}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":"\"transfer-1.example.com\""}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"endpoints = ["}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":"\"transfer-1.example.com:9010\""}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"]"}]]}]]}]}]
 1a:["$","p",null,{"children":["使用 MySQL 时，将 ",["$","code",null,{"children":"store_url"}]," 改为共享的 MySQL URL。不要在客户端配置或 ConfigMap\n中写入数据库凭据。"]}]
 1b:["$","p",null,{"children":"客户端只需要路由配置："}]
@@ -42,8 +42,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 20:["$","p",null,{"children":["部署后，在已启用 Transfer 的客户端执行 ",["$","code",null,{"children":"cv transfer list"}],"。再对一个小型已挂载 UFS\n文件执行 ",["$","code",null,{"children":"cv load <path> --watch"}],"，确认任务进入 ",["$","code",null,{"children":"Completed"}],"，并使用\n",["$","code",null,{"children":"cv fs --cache-only get"}]," 读取目标。"]}]
 21:["$","$L17",null,{"as":"h2","id":"灰度与回滚","children":"灰度与回滚"}]
 22:["$","p",null,{"children":["按客户端逐步启用 Transfer。",["$","code",null,{"children":"transfer.enabled = false"}]," 的客户端继续调用旧 Master Job\nAPI，因此单独部署 Transfer 不会改变已有工作负载。回滚客户端时只需关闭该客户端的\nTransfer；存在运行中任务时，不要删除 Transfer Store。"]}]
-23:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-24:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+23:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+24:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 25:["$","$L32",null,{"children":["$","$2b",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
 2f:true
 d:300

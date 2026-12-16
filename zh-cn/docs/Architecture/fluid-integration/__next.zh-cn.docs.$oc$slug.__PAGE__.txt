@@ -1,24 +1,24 @@
 4:"$Sreact.fragment"
-5:"/_next/static/chunks/22jpu0ioeg-6i.js"
-6:"/_next/static/chunks/1lemtyxul8nva.js"
-7:"/_next/static/chunks/09gm2vy13m22h.js"
-8:"/_next/static/chunks/0k4qe-_hyavzd.js"
-9:I[936064,["$5","$6","$7","$8"],"default"]
-a:I[481497,["$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3e89i0670otcs.js"
-10:"/_next/static/chunks/2wf6dtda61gme.js"
-11:"/_next/static/chunks/0l7lk3wh304e4.js"
-12:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-13:"/_next/static/chunks/1adne8fdas0e0.js"
-14:"/_next/static/chunks/1i1ytqd5_xisb.js"
-15:I[190776,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
-16:I[390156,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
+5:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+6:"/_next/static/chunks/0izfc2_ujzeap.js"
+7:"/_next/static/chunks/0jat7h_yw7k-r.js"
+8:"/_next/static/chunks/09pu9acqscmak.js"
+9:I[339756,["$5","$6","$7","$8"],"default"]
+a:I[837457,["$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/36etfujclxolj.js"
+10:"/_next/static/chunks/2slnclqjsz7pz.js"
+11:"/_next/static/chunks/052wo1hi2oj-9.js"
+12:"/_next/static/chunks/2zgrxy9seugy6.js"
+13:"/_next/static/chunks/13axjr_afw7dp.js"
+14:"/_next/static/chunks/18rne1ebqac9t.js"
+15:I[784436,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
+16:I[495492,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
 b4:"ViewportBoundary"
-b5:I[675049,["$5","$6","$7","$8"],"$b4"]
+b5:I[897367,["$5","$6","$7","$8"],"$b4"]
 b6:"MetadataBoundary"
-b7:I[675049,["$5","$6","$7","$8"],"$b6"]
+b7:I[897367,["$5","$6","$7","$8"],"$b6"]
 b8:"$Sreact.suspense"
-b9:I[934035,["$5","$6","$7","$8"],"IconMark"]
+b9:I[27201,["$5","$6","$7","$8"],"IconMark"]
 c:X
 c:C
 d:X
@@ -26,11 +26,11 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 3:[["children",{"s":{"n":"slug","t":"oc","k":"Architecture/fluid-integration","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 2:[["children",{"s":"docs","h":32,"c":"$Q3"}]]
 1:[["children",{"s":"zh-cn","h":96,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$Lb5",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$Lb7",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b8",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Curvine 与 Fluid 集成 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$Lb9","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@ba","v":null,"s":"$d"}},"a":"$@bb","u":"$@bc","b":"k36GQzYsIaknYW_1iUa8R"}
-bd:I[951315,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
-be:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
-bf:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
-cd:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$Lb5",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$Lb7",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b8",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Curvine 与 Fluid 集成 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$Lb9","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@ba","v":null,"s":"$d"}},"a":"$@bb","u":"$@bc","b":"ljH2qcHRHKVGgEp11Jso6"}
+bd:I[647873,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
+be:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
+bf:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
+cd:I[897367,["$5","$6","$7","$8"],"OutletBoundary"]
 17:["$","td",null,{"children":["启动普通 Curvine 服务；如果检测到 Fluid 运行时模式，则转到 ",["$","code",null,{"children":"/fluid-entrypoint.sh"}],"。"]}]
 18:["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"curvine-docker/fluid/entrypoint.sh"}]}],["$","td",null,{"children":["Fluid 入口脚本，会作为 ",["$","code",null,{"children":"/fluid-entrypoint.sh"}]," 打进主镜像，并判断 CacheRuntime / ThinRuntime 模式。"]}]]}]
 19:["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"curvine-docker/fluid/generate_config.py"}]}],["$","td",null,{"children":"解析 Fluid runtime JSON，为 CacheRuntime Pod 生成 Curvine TOML 配置。"}]]}]
@@ -184,8 +184,8 @@ ac:["$","$Lbe",null,{"className":"shiki shiki-themes github-light github-dark","
 ad:["$","p",null,{"children":"常见原因："}]
 ae:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","code",null,{"children":"CacheRuntimeClass"}]," 中没有配置 ",["$","code",null,{"children":"dataOperationSpecs"}],"。"]}],"\n",["$","li",null,{"children":[["$","code",null,{"children":"FLUID_DATALOAD_DATA_PATH"}]," 为空，或指向 Curvine 没有挂载的路径。"]}],"\n",["$","li",null,{"children":"DataLoad 命令使用了错误的 Curvine 配置或 master 地址。"}],"\n",["$","li",null,{"children":["更旧或自定义 Fluid 模板设置了 ",["$","code",null,{"children":"FLUID_RUNTIME_CONFIG_PATH"}],"，但没有挂载 runtime config 文件。"]}],"\n"]}]
 af:["$","p",null,{"children":["修复 ",["$","code",null,{"children":"dataOperationSpecs"}]," 中的命令后，重新应用 ",["$","code",null,{"children":"CacheRuntimeClass"}],"，再创建新的 ",["$","code",null,{"children":"DataLoad"}]," 资源。"]}]
-b0:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-b1:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+b0:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+b1:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 b2:["$","$Lcd",null,{"children":["$","$b8",null,{"name":"Next.MetadataOutlet","children":"$@ce"}]}]
 bc:true
 d:300

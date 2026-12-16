@@ -1,25 +1,25 @@
 4:"$Sreact.fragment"
-5:"/_next/static/chunks/22jpu0ioeg-6i.js"
-6:"/_next/static/chunks/1lemtyxul8nva.js"
-7:"/_next/static/chunks/09gm2vy13m22h.js"
-8:"/_next/static/chunks/0k4qe-_hyavzd.js"
-9:I[936064,["$5","$6","$7","$8"],"default"]
-a:I[481497,["$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3e89i0670otcs.js"
-10:"/_next/static/chunks/2wf6dtda61gme.js"
-11:"/_next/static/chunks/0l7lk3wh304e4.js"
-12:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-13:"/_next/static/chunks/1adne8fdas0e0.js"
-14:"/_next/static/chunks/1i1ytqd5_xisb.js"
-15:I[190776,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
-16:I[390156,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
-17:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
+5:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+6:"/_next/static/chunks/0izfc2_ujzeap.js"
+7:"/_next/static/chunks/0jat7h_yw7k-r.js"
+8:"/_next/static/chunks/09pu9acqscmak.js"
+9:I[339756,["$5","$6","$7","$8"],"default"]
+a:I[837457,["$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/36etfujclxolj.js"
+10:"/_next/static/chunks/2slnclqjsz7pz.js"
+11:"/_next/static/chunks/052wo1hi2oj-9.js"
+12:"/_next/static/chunks/2zgrxy9seugy6.js"
+13:"/_next/static/chunks/13axjr_afw7dp.js"
+14:"/_next/static/chunks/18rne1ebqac9t.js"
+15:I[784436,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
+16:I[495492,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
+17:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
 c4:"ViewportBoundary"
-c5:I[675049,["$5","$6","$7","$8"],"$c4"]
+c5:I[897367,["$5","$6","$7","$8"],"$c4"]
 c6:"MetadataBoundary"
-c7:I[675049,["$5","$6","$7","$8"],"$c6"]
+c7:I[897367,["$5","$6","$7","$8"],"$c6"]
 c8:"$Sreact.suspense"
-c9:I[934035,["$5","$6","$7","$8"],"IconMark"]
+c9:I[27201,["$5","$6","$7","$8"],"IconMark"]
 c:X
 c:C
 d:X
@@ -27,11 +27,11 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 3:[["children",{"s":{"n":"slug","t":"oc","k":"User-Manuals/Operations/cli","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 2:[["children",{"s":"docs","h":32,"c":"$Q3"}]]
 1:[["children",{"s":"zh-cn","h":96,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$Lc5",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$Lc7",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c8",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"命令行工具 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$Lc9","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@ca","v":null,"s":"$d"}},"a":"$@cb","u":"$@cc","b":"k36GQzYsIaknYW_1iUa8R"}
-cd:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
-ce:I[164341,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
-cf:I[951315,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
-e0:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$Lc5",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$Lc7",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c8",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"命令行工具 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$Lc9","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@ca","v":null,"s":"$d"}},"a":"$@cb","u":"$@cc","b":"ljH2qcHRHKVGgEp11Jso6"}
+cd:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
+ce:I[505014,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
+cf:I[647873,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
+e0:I[897367,["$5","$6","$7","$8"],"OutletBoundary"]
 18:["$","$Lcd",null,{"children":["$","code",null,{"children":["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"cv"}],["$","span",null,{"style":{"--shiki-light":"#005CC5","--shiki-dark":"#79B8FF"},"children":" --help"}]]}]}]}]
 19:["$","p",null,{"children":"当前源码对应的顶层命令为："}]
 1a:["$","$L17",null,{"className":"shiki shiki-themes github-light github-dark","style":{"--shiki-light":"#24292e","--shiki-dark":"#e1e4e8","--shiki-light-bg":"#fff","--shiki-dark-bg":"#24292e"},"tabIndex":"0","icon":"<svg viewBox=\"0 0 24 24\"><path d=\"M 6,1 C 4.354992,1 3,2.354992 3,4 v 16 c 0,1.645008 1.354992,3 3,3 h 12 c 1.645008,0 3,-1.354992 3,-3 V 8 7 A 1.0001,1.0001 0 0 0 20.707031,6.2929687 l -5,-5 A 1.0001,1.0001 0 0 0 15,1 h -1 z m 0,2 h 7 v 3 c 0,1.645008 1.354992,3 3,3 h 3 v 11 c 0,0.564129 -0.435871,1 -1,1 H 6 C 5.4358712,21 5,20.564129 5,20 V 4 C 5,3.4358712 5.4358712,3 6,3 Z M 15,3.4140625 18.585937,7 H 16 C 15.435871,7 15,6.5641288 15,6 Z\" fill=\"currentColor\" /></svg>","children":["$","$Lcd",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":["$","span",null,{"children":"Usage: cv [OPTIONS] <COMMAND>"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"Commands:"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  bench"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  fs"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  fsck"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  report"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  load"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  export"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  transfer"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  load-list"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  mount"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  umount"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  node"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  admin"}]}],"\n",["$","span",null,{"className":"line","children":["$","span",null,{"children":"  version"}]}]]}]}]}]
@@ -200,8 +200,8 @@ bc:["$","$L16",null,{"as":"h3","id":"hdfshdfs","children":["HDFS（",["$","code"
 bd:["$","div",null,{"className":"relative overflow-auto prose-no-margin my-6","tabIndex":0,"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"参数"}],["$","th",null,{"children":"必填/可选"}],["$","th",null,{"children":"描述"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"hdfs.namenode"}]}],["$","td",null,{"children":"可选"}],["$","td",null,{"children":"NameNode 地址；不填时从挂载 URI 的 authority 推导。"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"hdfs.root"}]}],["$","td",null,{"children":"可选"}],["$","td",null,{"children":"根路径；不填时从挂载 URI 的 path 推导。"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"hdfs.user"}]}],["$","td",null,{"children":"可选"}],["$","td",null,{"children":"HDFS 用户名。"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"hdfs.atomic_write_dir"}]}],["$","td",null,{"children":"可选"}],["$","td",null,{"children":"是否启用原子写目录。"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"hdfs.kerberos.ccache"}]}],["$","td",null,{"children":"可选"}],["$","td",null,{"children":["Kerberos ticket cache 路径；也可由 ",["$","code",null,{"children":"KRB5CCNAME"}]," 提供。"]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"hdfs.kerberos.krb5_conf"}]}],["$","td",null,{"children":"可选"}],["$","td",null,{"children":[["$","code",null,{"children":"krb5.conf"}]," 文件路径。"]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"hdfs.kerberos.keytab"}]}],["$","td",null,{"children":"可选"}],["$","td",null,{"children":"keytab 文件路径。"}]]}]]}]]}]}]
 be:["$","$L16",null,{"as":"h3","id":"webhdfswebhdfs","children":["WebHDFS（",["$","code",null,{"children":"webhdfs://"}],"）"]}]
 bf:["$","div",null,{"className":"relative overflow-auto prose-no-margin my-6","tabIndex":0,"children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"参数"}],["$","th",null,{"children":"必填/可选"}],["$","th",null,{"children":"描述"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"webhdfs.endpoint"}]}],["$","td",null,{"children":"可选"}],["$","td",null,{"children":"WebHDFS HTTP 服务地址；不填时从 URI 的 authority 推导。"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"webhdfs.root"}]}],["$","td",null,{"children":"可选"}],["$","td",null,{"children":"根路径。"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"webhdfs.delegation"}]}],["$","td",null,{"children":"可选"}],["$","td",null,{"children":"delegation token。"}]]}]]}]]}]}]
-c0:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-c1:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+c0:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+c1:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 c2:["$","$Le0",null,{"children":["$","$c8",null,{"name":"Next.MetadataOutlet","children":"$@e1"}]}]
 cc:true
 d:300

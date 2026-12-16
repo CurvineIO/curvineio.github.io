@@ -1,25 +1,25 @@
 4:"$Sreact.fragment"
-5:"/_next/static/chunks/22jpu0ioeg-6i.js"
-6:"/_next/static/chunks/1lemtyxul8nva.js"
-7:"/_next/static/chunks/09gm2vy13m22h.js"
-8:"/_next/static/chunks/0k4qe-_hyavzd.js"
-9:I[936064,["$5","$6","$7","$8"],"default"]
-a:I[481497,["$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3e89i0670otcs.js"
-10:"/_next/static/chunks/2wf6dtda61gme.js"
-11:"/_next/static/chunks/0l7lk3wh304e4.js"
-12:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-13:"/_next/static/chunks/1adne8fdas0e0.js"
-14:"/_next/static/chunks/1i1ytqd5_xisb.js"
-15:I[190776,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
-16:I[390156,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
-17:I[640788,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Image"]
+5:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+6:"/_next/static/chunks/0izfc2_ujzeap.js"
+7:"/_next/static/chunks/0jat7h_yw7k-r.js"
+8:"/_next/static/chunks/09pu9acqscmak.js"
+9:I[339756,["$5","$6","$7","$8"],"default"]
+a:I[837457,["$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/36etfujclxolj.js"
+10:"/_next/static/chunks/2slnclqjsz7pz.js"
+11:"/_next/static/chunks/052wo1hi2oj-9.js"
+12:"/_next/static/chunks/2zgrxy9seugy6.js"
+13:"/_next/static/chunks/13axjr_afw7dp.js"
+14:"/_next/static/chunks/18rne1ebqac9t.js"
+15:I[784436,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
+16:I[495492,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
+17:I[224110,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Image"]
 2b:"ViewportBoundary"
-2c:I[675049,["$5","$6","$7","$8"],"$2b"]
+2c:I[897367,["$5","$6","$7","$8"],"$2b"]
 2d:"MetadataBoundary"
-2e:I[675049,["$5","$6","$7","$8"],"$2d"]
+2e:I[897367,["$5","$6","$7","$8"],"$2d"]
 2f:"$Sreact.suspense"
-30:I[934035,["$5","$6","$7","$8"],"IconMark"]
+30:I[27201,["$5","$6","$7","$8"],"IconMark"]
 c:X
 c:C
 d:X
@@ -27,9 +27,9 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 3:[["children",{"s":{"n":"slug","t":"oc","k":"Overview/architecture","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 2:[["children",{"s":"docs","h":32,"c":"$Q3"}]]
 1:[["children",{"s":"zh-cn","h":96,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"技术架构 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L30","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@31","v":null,"s":"$d"}},"a":"$@32","u":"$@33","b":"k36GQzYsIaknYW_1iUa8R"}
-34:I[951315,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
-35:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"技术架构 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L30","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@31","v":null,"s":"$d"}},"a":"$@32","u":"$@33","b":"ljH2qcHRHKVGgEp11Jso6"}
+34:I[647873,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
+35:I[897367,["$5","$6","$7","$8"],"OutletBoundary"]
 18:["$","li",null,{"children":[["$","strong",null,{"children":"Replication / Tasks"}],"：后台复制和任务调度"]}]
 19:["$","p",null,{"children":["Worker 支持",["$","strong",null,{"children":"多层存储"}],"："]}]
 1a:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"MEM"}],"：内存层（< 100 ns）"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"SSD"}],"：NVMe / SATA（< 100 µs）"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"HDD"}],"：容量层（< 10 ms）"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"SPDK"}],"：用户空间 NVMe 加速"]}],"\n"]}]
@@ -45,8 +45,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 24:["$","$L16",null,{"as":"h2","id":"高可用设计","children":"高可用设计"}]
 25:["$","p",null,{"children":"Curvine 采用分布式架构设计，通过多副本机制和故障转移机制保证系统的高可用性。"}]
 26:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Raft协议"}],"：使用用 Raft 协议实现分布式一致性，保证数据的一致性和可靠性。"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"故障转移机制"}],"：故障自动转移，当主节点故障时，自动切换到备用节点，保证系统的高可用性。"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"多副本机制"}],"：多副本机制，保证数据的冗余备份，提高系统的可靠性和容错能力。"]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"快照机制"}],"：轻量级快照机制，定期备份数据，提高系统的恢复速度和稳定性。"]}],"\n"]}]
-27:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-28:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+27:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+28:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 29:["$","$L35",null,{"children":["$","$2f",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
 33:true
 d:300

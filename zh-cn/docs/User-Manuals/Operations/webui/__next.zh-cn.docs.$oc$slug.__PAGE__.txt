@@ -1,26 +1,26 @@
 4:"$Sreact.fragment"
-5:"/_next/static/chunks/22jpu0ioeg-6i.js"
-6:"/_next/static/chunks/1lemtyxul8nva.js"
-7:"/_next/static/chunks/09gm2vy13m22h.js"
-8:"/_next/static/chunks/0k4qe-_hyavzd.js"
-9:I[936064,["$5","$6","$7","$8"],"default"]
-a:I[481497,["$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3e89i0670otcs.js"
-10:"/_next/static/chunks/2wf6dtda61gme.js"
-11:"/_next/static/chunks/0l7lk3wh304e4.js"
-12:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-13:"/_next/static/chunks/1adne8fdas0e0.js"
-14:"/_next/static/chunks/1i1ytqd5_xisb.js"
-15:I[190776,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
-16:I[390156,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
-17:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
-18:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
+5:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+6:"/_next/static/chunks/0izfc2_ujzeap.js"
+7:"/_next/static/chunks/0jat7h_yw7k-r.js"
+8:"/_next/static/chunks/09pu9acqscmak.js"
+9:I[339756,["$5","$6","$7","$8"],"default"]
+a:I[837457,["$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/36etfujclxolj.js"
+10:"/_next/static/chunks/2slnclqjsz7pz.js"
+11:"/_next/static/chunks/052wo1hi2oj-9.js"
+12:"/_next/static/chunks/2zgrxy9seugy6.js"
+13:"/_next/static/chunks/13axjr_afw7dp.js"
+14:"/_next/static/chunks/18rne1ebqac9t.js"
+15:I[784436,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
+16:I[495492,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
+17:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
+18:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
 64:"ViewportBoundary"
-65:I[675049,["$5","$6","$7","$8"],"$64"]
+65:I[897367,["$5","$6","$7","$8"],"$64"]
 66:"MetadataBoundary"
-67:I[675049,["$5","$6","$7","$8"],"$66"]
+67:I[897367,["$5","$6","$7","$8"],"$66"]
 68:"$Sreact.suspense"
-69:I[934035,["$5","$6","$7","$8"],"IconMark"]
+69:I[27201,["$5","$6","$7","$8"],"IconMark"]
 c:X
 c:C
 d:X
@@ -28,10 +28,10 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 3:[["children",{"s":{"n":"slug","t":"oc","k":"User-Manuals/Operations/webui","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 2:[["children",{"s":"docs","h":32,"c":"$Q3"}]]
 1:[["children",{"s":"zh-cn","h":96,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L65",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L67",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$68",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Web管理界面 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L69","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@6a","v":null,"s":"$d"}},"a":"$@6b","u":"$@6c","b":"k36GQzYsIaknYW_1iUa8R"}
-6d:I[951315,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
-6e:I[640788,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Image"]
-6f:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L65",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L67",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$68",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Web管理界面 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L69","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@6a","v":null,"s":"$d"}},"a":"$@6b","u":"$@6c","b":"ljH2qcHRHKVGgEp11Jso6"}
+6d:I[647873,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
+6e:I[224110,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Image"]
+6f:I[897367,["$5","$6","$7","$8"],"OutletBoundary"]
 19:["$","$L18",null,{"children":["$","code",null,{"children":[["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"["}],["$","span",null,{"style":{"--shiki-light":"#6F42C1","--shiki-dark":"#B392F0"},"children":"web"}],["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"]"}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"hostname = "}],["$","span",null,{"style":{"--shiki-light":"#032F62","--shiki-dark":"#9ECBFF"},"children":"\"localhost\""}]]}],"\n",["$","span",null,{"className":"line","children":[["$","span",null,{"style":{"--shiki-light":"#24292E","--shiki-dark":"#E1E4E8"},"children":"port = "}],["$","span",null,{"style":{"--shiki-light":"#005CC5","--shiki-dark":"#79B8FF"},"children":"9000"}]]}]]}]}]
 1a:["$","p",null,{"children":["监控页面背后的指标采集器与 Prometheus 集成由 ",["$","code",null,{"children":"[web.observability]"}]," 控制，详见",["$","$L6d",null,{"href":"/docs/Deploy/Deploy-Curvine-Cluster/Distributed-Mode/conf","children":"配置参考"}],"。"]}]
 1b:["$","$L16",null,{"as":"h2","id":"导航结构","children":"导航结构"}]
@@ -103,8 +103,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 5d:["$","$L16",null,{"as":"h2","id":"observability-与-operations","children":"Observability 与 Operations"}]
 5e:["$","p",null,{"children":[["$","code",null,{"children":"/observability"}]," 用内置采集器渲染图表；当 ",["$","code",null,{"children":"[web.observability].mode"}]," 为 ",["$","code",null,{"children":"prometheus"}]," 或 ",["$","code",null,{"children":"auto"}]," 时改为查询 Prometheus。",["$","code",null,{"children":"/operations"}]," 是在这之上的健康视图：当前告警、激活的 Provider，以及抓取目标中有多大比例真的在上报。关闭 FUSE 抓取（",["$","code",null,{"children":"[web.observability.fuse].enabled = false"}],"）时，覆盖面板会如实把 FUSE 目标标为缺失。"]}]
 5f:["$","p",null,{"children":"通过Web管理界面，Curvine为用户提供了完整的集群管理和监控能力，大大简化了分布式缓存系统的运维工作，提高了管理效率和系统可观测性。"}]
-60:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-61:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+60:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+61:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 62:["$","$L6f",null,{"children":["$","$68",null,{"name":"Next.MetadataOutlet","children":"$@70"}]}]
 6c:true
 d:300

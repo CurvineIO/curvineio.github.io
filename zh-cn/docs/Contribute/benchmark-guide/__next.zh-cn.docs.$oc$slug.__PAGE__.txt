@@ -1,26 +1,26 @@
 4:"$Sreact.fragment"
-5:"/_next/static/chunks/22jpu0ioeg-6i.js"
-6:"/_next/static/chunks/1lemtyxul8nva.js"
-7:"/_next/static/chunks/09gm2vy13m22h.js"
-8:"/_next/static/chunks/0k4qe-_hyavzd.js"
-9:I[936064,["$5","$6","$7","$8"],"default"]
-a:I[481497,["$5","$6","$7","$8"],"default"]
-f:"/_next/static/chunks/3e89i0670otcs.js"
-10:"/_next/static/chunks/2wf6dtda61gme.js"
-11:"/_next/static/chunks/0l7lk3wh304e4.js"
-12:"/_next/static/chunks/1_qtpx_7_ufgx.js"
-13:"/_next/static/chunks/1adne8fdas0e0.js"
-14:"/_next/static/chunks/1i1ytqd5_xisb.js"
-15:I[190776,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
-16:I[390156,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
-17:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
-18:I[378000,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
+5:"/_next/static/chunks/0m8m3rhjq6ktx.js"
+6:"/_next/static/chunks/0izfc2_ujzeap.js"
+7:"/_next/static/chunks/0jat7h_yw7k-r.js"
+8:"/_next/static/chunks/09pu9acqscmak.js"
+9:I[339756,["$5","$6","$7","$8"],"default"]
+a:I[837457,["$5","$6","$7","$8"],"default"]
+f:"/_next/static/chunks/36etfujclxolj.js"
+10:"/_next/static/chunks/2slnclqjsz7pz.js"
+11:"/_next/static/chunks/052wo1hi2oj-9.js"
+12:"/_next/static/chunks/2zgrxy9seugy6.js"
+13:"/_next/static/chunks/13axjr_afw7dp.js"
+14:"/_next/static/chunks/18rne1ebqac9t.js"
+15:I[784436,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"DocsPage"]
+16:I[495492,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Heading"]
+17:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"CodeBlock"]
+18:I[224616,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"Pre"]
 3b:"ViewportBoundary"
-3c:I[675049,["$5","$6","$7","$8"],"$3b"]
+3c:I[897367,["$5","$6","$7","$8"],"$3b"]
 3d:"MetadataBoundary"
-3e:I[675049,["$5","$6","$7","$8"],"$3d"]
+3e:I[897367,["$5","$6","$7","$8"],"$3d"]
 3f:"$Sreact.suspense"
-40:I[934035,["$5","$6","$7","$8"],"IconMark"]
+40:I[27201,["$5","$6","$7","$8"],"IconMark"]
 c:X
 c:C
 d:X
@@ -28,9 +28,9 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 3:[["children",{"s":{"n":"slug","t":"oc","k":"Contribute/benchmark-guide","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@b","v":"$c","s":"$d"},"c":"$Qe"}]]
 2:[["children",{"s":"docs","h":32,"c":"$Q3"}]]
 1:[["children",{"s":"zh-cn","h":96,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L3c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L3e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"压测指南 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L40","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@41","v":null,"s":"$d"}},"a":"$@42","u":"$@43","b":"k36GQzYsIaknYW_1iUa8R"}
-44:I[951315,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
-45:I[675049,["$5","$6","$7","$8"],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L3c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L3e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"压测指南 - Curvine"}],["$","link","1",{"rel":"shortcut icon","href":"/img/favicon.ico"}],["$","link","2",{"rel":"icon","href":"/img/curvine_logo.svg","type":"image/svg+xml"}],["$","link","3",{"rel":"icon","href":"/img/favicon.ico","sizes":"16x16 32x32 48x48 64x64 128x128 256x256"}],["$","link","4",{"rel":"apple-touch-icon","href":"/img/apple-touch-icon.png"}],["$","$L40","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@41","v":null,"s":"$d"}},"a":"$@42","u":"$@43","b":"ljH2qcHRHKVGgEp11Jso6"}
+44:I[647873,["$5","$6","$7","$8","$f","$10","$11","$12","$13","$14"],"default"]
+45:I[897367,["$5","$6","$7","$8"],"OutletBoundary"]
 19:["$","li",null,{"children":["$","code",null,{"children":"-numFiles 1000"}]}]
 1a:["$","li",null,{"children":["$","code",null,{"children":"-bytesToWrite 0"}]}]
 1b:["$","p",null,{"children":["脚本支持的操作有 ",["$","code",null,{"children":"createWrite"}],"、",["$","code",null,{"children":"openRead"}],"、",["$","code",null,{"children":"rename"}],"、",["$","code",null,{"children":"delete"}],"、",["$","code",null,{"children":"rmdir"}],"。"]}]
@@ -61,8 +61,8 @@ e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$",
 34:["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","code",null,{"children":"make all"}]," 是最直接的方式，因为它会同时生成 ",["$","code",null,{"children":"curvine-bench"}],"、Java SDK jar、启动脚本和复制后的 ",["$","code",null,{"children":"tests/"}]," 目录。"]}],"\n",["$","li",null,{"children":["如果你用 ",["$","code",null,{"children":"bin/curvine-fuse.sh --mnt-path ..."}]," 修改了挂载点，",["$","code",null,{"children":"curvine-bench.sh"}]," 或 ",["$","code",null,{"children":"fio-test.sh -t"}]," 里也要使用同一路径。"]}],"\n",["$","li",null,{"children":["这些脚本会 source ",["$","code",null,{"children":"conf/curvine-env.sh"}],"，因此 ",["$","code",null,{"children":"CURVINE_HOME"}]," 必须指向安装根目录，而不是源码根目录。"]}],"\n"]}]
 35:["$","$L16",null,{"as":"h2","id":"故障排查","children":"故障排查"}]
 36:["$","ul",null,{"children":["\n",["$","li",null,{"children":["找不到 ",["$","code",null,{"children":"curvine-bench"}],"：重新执行 ",["$","code",null,{"children":"make all"}],"，或至少构建 ",["$","code",null,{"children":"tests"}]," 包。"]}],"\n",["$","li",null,{"children":["找不到 ",["$","code",null,{"children":"curvine-hadoop-*shade.jar"}],"：不要使用 ",["$","code",null,{"children":"--skip-java-sdk"}],"，重新构建。"]}],"\n",["$","li",null,{"children":["FIO 提示目录未挂载：先启动 FUSE，并用 ",["$","code",null,{"children":"mount | grep curvine"}]," 确认。"]}],"\n",["$","li",null,{"children":["集群连接失败：检查 ",["$","code",null,{"children":"conf/curvine-cluster.toml"}],"，并参考 ",["$","$L44",null,{"href":"/docs/Contribute/debugging-guide","children":"调试指南"}],"。"]}],"\n"]}]
-37:["$","script","script-0",{"src":"/_next/static/chunks/1adne8fdas0e0.js","async":true}]
-38:["$","script","script-1",{"src":"/_next/static/chunks/1i1ytqd5_xisb.js","async":true}]
+37:["$","script","script-0",{"src":"/_next/static/chunks/13axjr_afw7dp.js","async":true}]
+38:["$","script","script-1",{"src":"/_next/static/chunks/18rne1ebqac9t.js","async":true}]
 39:["$","$L45",null,{"children":["$","$3f",null,{"name":"Next.MetadataOutlet","children":"$@46"}]}]
 43:true
 d:300
